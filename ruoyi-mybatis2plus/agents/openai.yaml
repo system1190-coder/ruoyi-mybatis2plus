@@ -1,0 +1,4 @@
+interface:
+  display_name: "RuoYi MyBatis2Plus"
+  short_description: "Migrate RuoYi projects from MyBatis to MyBatis-Plus"
+  default_prompt: "Use $ruoyi-mybatis2plus to migrate this RuoYi project from MyBatis to MyBatis-Plus."
